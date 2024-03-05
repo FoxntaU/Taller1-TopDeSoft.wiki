@@ -36,7 +36,10 @@ A continuación, la figura dos (2) muestra los servicios a usar y cómo se verí
 **Figura 2**
 
 *Diagrama de la arquitectura del sistema en Google Cloud Platform.*
-![receiptStructProject-structure-receipt-job-class-diagram 1](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/363d84eb-6231-45c5-abe1-f3103b859813)
+
+
+![receiptStructProject-system-context 1](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/75324cd7-0a1b-4725-94b3-a13d21fb1d8b)
+
 
 **Tabla 2**
 
@@ -61,5 +64,5 @@ La figura número tres (3) enseña el diagrama de clases y las relaciones entre 
 
 *Diagrama de clases del servicio Cloud Functions: Application*
 
-![receiptStructProject-system-context 1](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/75324cd7-0a1b-4725-94b3-a13d21fb1d8b)
+![receiptStructProject-structure-receipt-job-class-diagram 1](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/363d84eb-6231-45c5-abe1-f3103b859813)
 
