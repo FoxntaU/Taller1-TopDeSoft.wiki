@@ -20,7 +20,8 @@ Tal y como se había mencionado, la problemática a tratar es la estructuración
 
 *Diagrama de contexto del sistema ReceiptStruct.*
 
-![receiptStructProject-system-context.svg](Taller%2001%201b23f996bd04400990aa2d527ebf2a9a/receiptStructProject-system-context.svg)
+![Diagrama sin título-system-context drawio](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/d17ee519-85cc-4e34-95d0-138a941ee216)
+
 
 **Tabla** *Sobre los sistemas y sus roles.*
 
