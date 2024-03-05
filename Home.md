@@ -38,8 +38,8 @@ A continuación, la figura dos (2) muestra los servicios a usar y cómo se verí
 
 *Diagrama de la arquitectura del sistema en Google Cloud Platform.*
 
-![Diagrama sin título-gcp-arquitectural-diagram drawio](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/24034b6f-39e7-405f-8b6b-6b5175483fc6)
 
+![Diagrama sin título-gcp-arquitectural-diagram drawio](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/7241da3d-6849-4600-a075-65ab49810917)
 
 
 **Tabla 2**
