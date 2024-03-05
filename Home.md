@@ -64,5 +64,6 @@ La figura número tres (3) enseña el diagrama de clases y las relaciones entre 
 
 *Diagrama de clases del servicio Cloud Functions: Application*
 
-![receiptStructProject-structure-receipt-job-class-diagram 1](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/363d84eb-6231-45c5-abe1-f3103b859813)
+
+![Diagrama sin título-structure-receipt-job-class-diagram drawio](https://github.com/FoxntaU/Taller1-TopDeSoft/assets/140737499/5de1fc2b-0d43-4411-9816-f1d01e5ced72)
 
